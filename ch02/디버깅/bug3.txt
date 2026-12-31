@@ -1,0 +1,5 @@
+값 = int(input("나이: "))
+if 값 == 25:
+    print("스물다섯")
+else:
+    print("스물다섯이 아님 — 입력값:", repr(값), type(값).__name__)
